@@ -107,4 +107,4 @@ end)
 ```
 
 # Do I need to update this script?
-If you only care about the basic needs, then no. Though, this repository will still be maintained to support newer object classes Roblox will add.
+If you only care about the basic needs, then no. Although, this repository will still be maintained to support newer object classes Roblox may add in the near future.
