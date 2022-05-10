@@ -79,7 +79,7 @@ MeshParts, Scripts, and SurfaceAppearance can persist, but they need to be prese
 * MeshParts and SurfaceAppearances must have matching copies containing the same Properties as the one in ServerStorage. Name will not matter.
 
 ### Deprecated Objects
-Deprecated objects are objects that are no longer being maintained by Roblox engineers. These objects are not supported in this script as well.
+Deprecated objects are objects that are no longer being maintained by Roblox engineers. These objects are supported in this script, but certain objects may not fully persist, meanining that there are certain properties of deprecated objects that may not save.
 
 # Read and Write Requests Info
 Roblox's Data Stores offer a limited amount of Read and Write requests within an experience, therefore it is important to know when this script is requesting to read and write.
