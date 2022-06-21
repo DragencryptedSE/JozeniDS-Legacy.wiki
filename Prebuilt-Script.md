@@ -5,7 +5,7 @@ This script and the DataSerializer module must be parented to `ServerScriptServi
 local DataSettings = {
 	--{DATA}--
 	--Any changes made below are susceptible to a clean data wipe, or revert data to its previous.
-	["Name"] = "DS_Test2V0-0-0"; --DataStore name for the entire game.
+	["Name"] = "DS_TestLV0-0-0"; --DataStore name for the entire game.
 	["Key"] = "Plr_"; --prefix for key. Example: "Player_" is used for "Player_123456".
 
 	--{FEATURES}--
@@ -13,7 +13,7 @@ local DataSettings = {
 	["SaveTime"] = 1; --time (in minutes) how often it should automatically save.
 
 	["UseStudioScope"] = true; --set to true to use a different Scope for Studio only.
-	["DevName"] = "DEV/DS_Test2V0-0-0"; --Name of the Data Store for Studio if UseStudioScope is true.
+	["DevName"] = "DEV/DS_TestLV0-0-0"; --Name of the Data Store for Studio if UseStudioScope is true.
 	["DevKey"] = "Dev_"; --Key of the Data Store for Studio, if UseStudioScope is true.
 }
 
