@@ -1,1 +1,2 @@
-Welcome to the wiki!
+# Sections
+[Tutorial](https://github.com/DragencryptedSE/JozeniDS-Legacy/wiki/Tutorial)
