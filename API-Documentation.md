@@ -49,7 +49,7 @@ The GlobalDataStore currently being used.
 ```
 Initializes/gets the data store folder for the player. If the folder does not exist, it will make a new one and parent it to the player. 
 If the player does not have old data, then PresetPlayerData will be set as the new default data for the player. 
-plr:SetAttribute("DataStoreLoaded", folderName: string) is called after the player finishes loading, returns the name of Folder.
+plr:SetAttribute("DSLoaded", folderName: string) is called after the player finishes loading, returns the name of Folder.
 ```
 **Defaults**
 - plr = `Player`
@@ -69,8 +69,8 @@ If an error occured while retrieving Player data, then only the Folder will be r
 `void` DataStore:Update([Player](https://developer.roblox.com/en-us/api-reference/class/Player) plr, [string](https://developer.roblox.com/en-us/api-reference/lua-docs/string) key) `[Yields]`
 ```
 Serializes the folder, then sends it to the Data Store.
-plr:SetAttribute("IsSavingData", true) is called first, while DataStore is updating data.
-plr:SetAttribute("IsSavingData", false) is called after the DataStore finishes updating data.
+plr:SetAttribute("IsSaving", true) is called first, while DataStore is updating data.
+plr:SetAttribute("IsSaving", false) is called after the DataStore finishes updating data.
 ```
 **Defaults**
 - plr = `Player`
@@ -82,8 +82,8 @@ plr:SetAttribute("IsSavingData", false) is called after the DataStore finishes u
 ```
 Same as DataStore:Update() except it also cleans up debris from ObjectValues.
 This is only recommended to use when the player is removing.
-plr:SetAttribute("IsSavingData", true) is called first, while DataStore is updating data.
-plr:SetAttribute("IsSavingData", false) is called after the DataStore finishes updating data.
+plr:SetAttribute("IsSaving", true) is called first, while DataStore is updating data.
+plr:SetAttribute("IsSaving", false) is called after the DataStore finishes updating data.
 ```
 **Defaults**
 - plr = `Player`
