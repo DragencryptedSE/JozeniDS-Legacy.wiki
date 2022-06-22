@@ -55,25 +55,25 @@ local Players = game:GetService("Players")
 
 Players.PlayerAdded:Connect(function(Player)
     --check if data store loaded
-    if not Player:GetAttribute("DataStoreLoaded") then
-        Player:GetAttributeChangedSignal("DataStoreLoaded"):Wait()
+    if not Player:GetAttribute("DSLoaded") then
+        Player:GetAttributeChangedSignal("DSLoaded"):Wait()
     end
     
     --find Player Data folder
-    local PlayerData = Player:FindFirstChild(Player:GetAttribute("DataStoreLoaded"))
+    local PlayerData = Player:FindFirstChild(Player:GetAttribute("DSLoaded"))
 end)
 ```
 
 ## Making a Save Icon
-While the Player's data is saving, `Player:GetAttribute("IsSavingData")` will be set to `true`, then `false` when it finishes saving data on the Player. 
+While the Player's data is saving, `Player:GetAttribute("IsSaving")` will be set to `true`, then `false` when it finishes saving data on the Player. 
 
 How to use this in code:
 ```
 local Players = game:GetService("Players")
 local Player = Players.LocalPlayer
 
-Player:GetAttributeChangedSignal("IsSavingData"):Connect(function()
-    local isSaving = Player:GetAttribute("IsSavingData")
+Player:GetAttributeChangedSignal("IsSaving"):Connect(function()
+    local isSaving = Player:GetAttribute("IsSaving")
     if isSaving then
         -- do something with icon
     else
