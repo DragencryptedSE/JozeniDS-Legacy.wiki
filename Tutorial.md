@@ -49,7 +49,7 @@ Deprecated objects are objects that are no longer being maintained by Roblox eng
 # Other Uses
 
 ## Retrieving Data Folder
-After DataStore:Get() is called, it will set an attribute named "DataStoreLoaded" to the `Player` containing the name of the `Folder` that is parented to the Player. This example shows how to retrieve the PlayerData folder from the Player:
+After DataStore:Get() is called, it will set an attribute named "DSLoaded" to the `Player` containing the name of the `Folder` that is parented to the Player. This example shows how to retrieve the PlayerData folder from the Player:
 ```
 local Players = game:GetService("Players")
 
