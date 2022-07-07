@@ -1,5 +1,4 @@
 # Contents
 - [API Documentation](https://github.com/DragencryptedSE/JozeniDS-Legacy/wiki/API-Documentation)
-- [Prebuilt Script](https://github.com/DragencryptedSE/JozeniDS-Legacy/wiki/Prebuilt-Script)
-- [Solving the RAM Issue](https://github.com/DragencryptedSE/JozeniDS-Legacy/wiki/Solving-the-RAM-Issue)
+- [Scripts Resources](https://github.com/DragencryptedSE/JozeniDS-Legacy/wiki/Scripts-Resources)
 - [Tutorial](https://github.com/DragencryptedSE/JozeniDS-Legacy/wiki/Tutorial)
